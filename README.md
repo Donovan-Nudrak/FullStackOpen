@@ -93,7 +93,7 @@ A REST API for managing blog posts with user registration, login, and JWT-protec
 Each subproject is independent. Clone the repository and work inside the relevant directory.
 
 ```bash
-git clone git@github.com:Donovan-Nudrak/FullStackOpen.git
+git clone https://github.com/Donovan-Nudrak/FullStackOpen.git
 cd FullStackOpen
 ```
 
