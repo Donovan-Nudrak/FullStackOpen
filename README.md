@@ -8,6 +8,16 @@ Course exercises and projects from [Full Stack Open](https://fullstackopen.com/e
 
 ---
 
+![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-22-339933?logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-5-000000?logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-Atlas-47A248?logo=mongodb&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-Build-646CFF?logo=vite&logoColor=white)
+![Certificate](https://img.shields.io/badge/Certificate-85%20exercises-blue)
+[![Render](https://img.shields.io/badge/Deployed-Render-46E3B7?logo=render&logoColor=white)](https://fullstackopen-9laj.onrender.com/)
+
+---
+
 ## Overview
 
 | Part | Content | Technologies | Status |
